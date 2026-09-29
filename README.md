@@ -10,11 +10,7 @@ Software engineer specializing in scalable, secure web applications — React/Ne
 ![Kaduna, Nigeria](https://img.shields.io/badge/Kaduna%2C%20Nigeria-378ADD?style=flat-square)
 ![Building in public](https://img.shields.io/badge/Building%20in%20public-BA7517?style=flat-square)
 
-[![GitHub](https://img.shields.io/static/v1?message=Moh-dakai&logo=github&label=&color=181717&logoColor=white&style=flat-square)](https://github.com/Moh-dakai)
-&nbsp;
 [![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=flat-square)](https://www.linkedin.com/in/muhammad-abass-mudasir)
-&nbsp;
-[![Email](https://img.shields.io/static/v1?message=maxmcgrath207%40gmail.com&logo=gmail&label=&color=EA4335&logoColor=white&style=flat-square)](mailto:maxmcgrath207@gmail.com)
 &nbsp;
 [![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=Moh-dakai.Moh-dakai&left_color=1D9E75&right_color=085041)](https://github.com/Moh-dakai)
 
