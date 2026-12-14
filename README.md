@@ -39,7 +39,35 @@ Software engineer specializing in scalable, secure web applications — React/Ne
 
 ## Featured projects
 
-### [Aiki — AI Job Application Copilot](https://github.com/Moh-dakai)
+### [ScamCheck — Hybrid On-Device / Cloud Scam Checker](https://github.com/Moh-dakai/scamcheck-hybrid-ai)
+Chrome web app that analyzes suspicious texts and emails without leaking them to the cloud: Gemini Nano runs on-device when available and falls back to Gemini 3.5 Flash-Lite via Firebase AI Logic. Returns a verdict, exact red flags, and safe next steps, with a shared JSON schema across both engines, App Check protection, and a clear disclosure of which engine answered. Built for the Africa Deep Tech Challenge 2026.
+
+`Gemini Nano` &nbsp; `Firebase AI Logic` &nbsp; `On-device AI` &nbsp; `App Check`
+
+---
+
+### [Release Radar — Rovo Agent + MCP Server](https://github.com/Moh-dakai/release-radar-forge)
+Atlassian Forge app that answers "is this ticket safe to ship?" inside Rovo Chat. It reads Jira and Confluence as the asking user, computes a deterministic 0–100 risk score with evidence and issue keys, and exposes the same actions through an MCP endpoint for external clients. The LLM only explains the score — the scoring itself is testable code.
+
+`Atlassian Forge` &nbsp; `Rovo` &nbsp; `MCP` &nbsp; `Jira / Confluence`
+
+---
+
+### [Dependency Graveyard — Kiroween 2026](https://github.com/Moh-dakai/dependency-graveyard)
+Haunted, zero-build audit of a `package.json`: every dependency becomes a tombstone classified dead, sickly, or alive against the live npm registry, with a resurrection guide suggesting maintained alternatives and a Markdown obituary report for PRs. Includes 19 tests (including property-based tests) and accessibility support.
+
+`JavaScript` &nbsp; `npm Registry` &nbsp; `Accessibility` &nbsp; `Property-Based Testing`
+
+---
+
+### [Pitch Red-Team — Human-in-the-Loop Pitch Stress-Test Agent](https://github.com/Moh-dakai/pitch-red-team)
+AI agent that stress-tests a founder's pitch by surfacing hidden assumptions and drafting tough investor questions — but never writes the founder's answers. Runs fully locally with Ollama or on free Groq/Gemini tiers, with human checkpoints at every stage and a downloadable prep sheet.
+
+`Node.js` &nbsp; `Ollama` &nbsp; `LLM Agents` &nbsp; `Human-in-the-loop`
+
+---
+
+### [Aiki — AI Job Application Copilot](https://github.com/Moh-dakai/Aiki)
 Chrome extension that stores a candidate's career history once, then auto-fills job applications, generates a tailored resume/cover letter as PDFs per role, and surfaces roles that don't reach major job boards.
 
 `Chrome Extension APIs` &nbsp; `Gemma` &nbsp; `PDF generation` &nbsp; `AI`
